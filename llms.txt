@@ -25,4 +25,6 @@
 
 ## 주요 페이지
 - 홈: https://opsmedia.co.kr/
+- 법률영상 제작: https://opsmedia.co.kr/legal-video/
+- 교육영상 제작: https://opsmedia.co.kr/education-video/
 - 의뢰서와 연락처: https://opsmedia.co.kr/#contact
