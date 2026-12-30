@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://opsmedia.co.kr/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://opsmedia.co.kr/en/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://opsmedia.co.kr/legal-video/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://opsmedia.co.kr/education-video/</loc><lastmod>2026-12-18</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://opsmedia.co.kr/</loc><lastmod>2026-12-29</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://opsmedia.co.kr/"/><xhtml:link rel="alternate" hreflang="en" href="https://opsmedia.co.kr/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://opsmedia.co.kr/"/></url>
+  <url><loc>https://opsmedia.co.kr/en/</loc><lastmod>2026-12-29</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://opsmedia.co.kr/"/><xhtml:link rel="alternate" hreflang="en" href="https://opsmedia.co.kr/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://opsmedia.co.kr/"/></url>
+  <url><loc>https://opsmedia.co.kr/ad-video/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://opsmedia.co.kr/education-video/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://opsmedia.co.kr/legal-video/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://opsmedia.co.kr/startup-video/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://opsmedia.co.kr/youtube-video/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://opsmedia.co.kr/corporate-video/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://opsmedia.co.kr/faq/</loc><lastmod>2026-12-29</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://opsmedia.co.kr/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://opsmedia.co.kr/en/faq/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://opsmedia.co.kr/faq/"/></url>
+  <url><loc>https://opsmedia.co.kr/en/faq/</loc><lastmod>2026-12-29</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://opsmedia.co.kr/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://opsmedia.co.kr/en/faq/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://opsmedia.co.kr/faq/"/></url>
 </urlset>
